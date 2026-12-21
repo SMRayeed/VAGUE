@@ -525,7 +525,7 @@ def main():
             waiting.append(f"{d}: incomplete on the main questions: {', '.join(short)}")
     roots = sorted([(os.path.abspath(S), "$ARA_ROOT"), (os.path.dirname(os.path.abspath(S)), "$VAGUE_SCRATCH"),
                     (os.path.abspath(a.page_root) if a.page_root else "\0", "$VAGUE_ROOT/page"),
-                    (os.path.expanduser("~"), "~")], key=lambda x: -len(x[0]))
+                    (os.path.expanduser("~"), "~")], key=lambda x: -len(x[0])) + [("CLADE", "VAGUE-Page")]
     print("== results/: the report files")
     n = 0
     for pat in REPORTS:
