@@ -288,7 +288,7 @@ def collect_page_answers(a, out, items):
                 print("      answered other prompts: " + "; ".join(stale))
                 problems.append(f"page answers, {domain} {tag}: {'; '.join(stale)} answered prompts that are not the released ones")
             if missing:
-                waiting.append(f"page answers, {domain} {tag}: {', '.join(missing)}")
+                problems.append(f"page answers, {domain} {tag}: no answer file for {', '.join(missing)}")
         if domain == "primekg":
             its = items.get((domain, "clean"), {})
             sets, stale, missing = {}, [], []
@@ -314,7 +314,7 @@ def collect_page_answers(a, out, items):
                 odd = [m for m, v in sets.items() if v != by.most_common(1)[0][0]]
                 problems.append(f"page open-ended answers: {', '.join(odd)} were asked a different set of questions")
             if missing:
-                waiting.append(f"page open-ended answers: {', '.join(missing)}")
+                problems.append(f"page open-ended answers: no answer file for {', '.join(missing)}")
         n = 0
         for pat in PAGE_EXTRA[sub]:
             for p in sorted(glob.glob(os.path.join(work, pat))):
