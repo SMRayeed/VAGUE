@@ -56,10 +56,11 @@ MIRROR = ["eval4/items_*.jsonl", "eval4/option_check/items_clean/*.jsonl", "eval
 ANSWERS = ["eval4/answers", "eval4/answers_big", "eval4/answers_onehop", "eval4/answers_scores",
            "eval4/answers_final_hops", "eval4/answers_final_hops_onehop", "eval4/answers_threehop_large",
            "eval4/answers_pad", "eval4/answers_trim", "eval4/answers_reason", "eval4/agent", "eval4/judged_answers",
-           "eval4/judged_big", "eval4/api_batch/answers", "eval4/api_batch/judged", "eval4/api_onehop/answers",
+           "eval4/judged_big", "eval4/api_batch/answers", "eval4/api_batch/judged", "eval4/judged", "eval4/api_onehop/answers",
            "large/answers", "detect/pred"]
 MIRROR_IF_THERE = ["eval4/audit/relation/filled/*.csv", "eval4/audit/relation/relation_model_*.jsonl"]
-REPORTS = ["eval4/clean/*.txt", "eval4/option_check/*.txt", "eval4/onehop/*.txt", "eval4/threehop/*.txt",
+REPORTS = ["eval4/answers_big/*.txt", "eval4/api_batch/*.txt", "eval4/api_onehop/*.txt", "eval4/agent/*.txt",
+           "eval4/answers_reason/*.txt", "eval4/clean/*.txt", "eval4/option_check/*.txt", "eval4/onehop/*.txt", "eval4/threehop/*.txt",
            "eval4/length_control/*.txt", "eval4/audit_human/*.txt", "detect/*.txt", "large/*.txt"]
 PAGE_REPORTS = ["results/vp/summary.txt", "results/vp/abstain_*_main.txt", "results/vp/abstain_*_big.txt",
                 "results/vp/granularity_main.txt", "results/vp/granularity_big.txt",
