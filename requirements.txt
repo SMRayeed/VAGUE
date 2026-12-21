@@ -1,0 +1,10 @@
+# Reports, question building and the API runs use the standard library only.
+# Running open models, the retrievers and the detectors needs:
+torch
+transformers>=4.57
+huggingface_hub
+numpy
+pyarrow
+peft          # the LoRA detector (hop/scripts/detect_lora.py)
+rdflib        # the Wikidata test fixture (hop/tests)
+# optional: vllm, for the reasoning models (REASON_ENGINE=vllm)

@@ -1,0 +1,32 @@
+# run output and caches
+logs/
+work/
+wandb/
+tmp/
+__pycache__/
+.ipynb_checkpoints/
+*.out
+*.err
+*.log
+slurm-*
+# weights and binary artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.faiss
+# credentials
+.env
+.env.*
+.*_keys
+*_keys
+*.key
+*secret*
+*.pem
+# data lives on the Hugging Face Hub
+data/
+_reports/
